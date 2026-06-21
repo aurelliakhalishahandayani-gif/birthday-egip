@@ -1,0 +1,231 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Egiep 💜</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Floating Background -->
+    <div id="stars"></div>
+    <div id="petals"></div>
+    <div id="butterflies"></div>
+
+    <!-- Opening Screen -->
+    <section id="welcome-screen" class="screen active">
+
+        <div class="glass-card">
+
+            <h1>💜 Happy Birthday 💜</h1>
+
+            <h2>EFINEGIFT IKHDANDRI</h2>
+
+            <p>
+                A little birthday adventure made with love.
+            </p>
+
+            <button id="startBtn">
+                Start Adventure ✨
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Level 1 -->
+    <section id="memory-screen" class="screen">
+
+        <div class="glass-card">
+
+            <h2>🧠 Memory Challenge</h2>
+
+            <p>
+                Match all pairs to continue.
+            </p>
+
+            <div id="memory-board">
+
+                <!-- Filled by JS -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Level 2 -->
+    <section id="maze-screen" class="screen">
+
+        <div class="glass-card large">
+
+            <h2>🗺️ Birthday Adventure</h2>
+
+            <p>
+                Collect the flower ⭐, key 🔑 and reach the door 🚪
+            </p>
+
+            <div class="status">
+
+                Flower:
+                <span id="flower-status">❌</span>
+
+                &nbsp;&nbsp;
+
+                Key:
+                <span id="key-status">❌</span>
+
+            </div>
+
+            <div id="maze">
+
+                <!-- Filled by JS -->
+
+            </div>
+
+            <p class="instruction">
+                Move with W A S D or Arrow Keys
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Envelope -->
+    <section id="envelope-screen" class="screen">
+
+        <div class="glass-card">
+
+            <h2>✉️ A Letter For You</h2>
+
+            <div id="envelope">
+
+                <div class="envelope-front">
+                    💌
+                </div>
+
+            </div>
+
+            <p>
+                Click the envelope
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Message -->
+    <section id="message-screen" class="screen">
+
+        <div class="letter">
+
+            <h2>💜</h2>
+
+            <p id="messageText">
+                Thank you for helping me out when I was struggling,
+                even though I know you were going through a hard time too.
+            </p>
+
+            <button id="nextMessage">
+                Next 💜
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Memory Book -->
+    <section id="book-screen" class="screen">
+
+        <div class="book">
+
+            <div class="page active-page" id="page1">
+
+                <img src="Foto1.jpeg" alt="Memory">
+
+            </div>
+
+            <div class="page" id="page2">
+
+                <div class="page-content">
+
+                    <h3>Best Friend</h3>
+
+                    <p>
+                        Always remember no matter what happens
+                        you'll forever be my best friend because
+                        you were there for me when no one else ever was.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="page" id="page3">
+
+                <img src="Foto2.jpg" alt="Memory">
+
+            </div>
+
+            <div class="page" id="page4">
+
+                <div class="page-content">
+
+                    <h3>For You</h3>
+
+                    <p>
+                        You are so much more beautiful than you think.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <button id="nextPage">
+            Turn Page 📖
+        </button>
+
+    </section>
+
+    <!-- Final -->
+    <section id="final-screen" class="screen">
+
+        <div class="glass-card">
+
+            <h1>🎂 Happy Birthday 🎂</h1>
+
+            <h2>EFINEGIFT IKHDANDRI</h2>
+
+            <p>
+                Thank you for being my best friend.
+            </p>
+
+            <p>
+                May your 20th year bring happiness,
+                success, health, and beautiful memories.
+            </p>
+
+            <h3>
+                Love, Aurel 💜
+            </h3>
+
+        </div>
+
+        <div id="confetti-container"></div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

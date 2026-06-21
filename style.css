@@ -1,0 +1,365 @@
+```css
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    overflow:hidden;
+    background:
+    radial-gradient(circle at top,#f5e6ff,#e8c9ff,#dcb4ff);
+    position:relative;
+}
+
+/* SCREEN */
+
+.screen{
+    width:100%;
+    min-height:100vh;
+    display:none;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    padding:20px;
+}
+
+.active{
+    display:flex;
+}
+
+/* GLASS CARD */
+
+.glass-card{
+    background:rgba(255,255,255,0.2);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.3);
+    border-radius:30px;
+    padding:35px;
+    text-align:center;
+    max-width:850px;
+    width:100%;
+    box-shadow:
+    0 8px 30px rgba(0,0,0,.15);
+}
+
+.large{
+    max-width:950px;
+}
+
+h1{
+    color:#7b2cbf;
+    margin-bottom:10px;
+}
+
+h2{
+    color:#8b3dff;
+    margin-bottom:10px;
+}
+
+h3{
+    color:#7b2cbf;
+}
+
+p{
+    color:#4d2c5e;
+    line-height:1.8;
+}
+
+/* BUTTON */
+
+button{
+    margin-top:20px;
+    border:none;
+    background:#9d4edd;
+    color:white;
+    padding:14px 28px;
+    border-radius:50px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    background:#7b2cbf;
+}
+
+/* FLOATING STARS */
+
+#stars::before,
+#stars::after{
+    content:"✨ ✨ ✨ ✨ ✨ ✨ ✨";
+    position:absolute;
+    width:100%;
+    font-size:24px;
+    animation:floatStars 25s linear infinite;
+    opacity:.8;
+}
+
+#stars::after{
+    top:50%;
+    animation-delay:10s;
+}
+
+@keyframes floatStars{
+
+    from{
+        transform:translateX(-100%);
+    }
+
+    to{
+        transform:translateX(100%);
+    }
+
+}
+
+/* PETALS */
+
+#petals::before{
+    content:"🌸 🌸 🌸 🌸 🌸 🌸 🌸 🌸";
+    position:absolute;
+    width:100%;
+    font-size:26px;
+    animation:petalsFall 12s linear infinite;
+}
+
+@keyframes petalsFall{
+
+    from{
+        transform:translateY(-150px);
+    }
+
+    to{
+        transform:translateY(120vh);
+    }
+
+}
+
+/* BUTTERFLIES */
+
+#butterflies::before{
+    content:"🦋";
+    position:absolute;
+    left:-10%;
+    top:25%;
+    font-size:40px;
+    animation:flyButterfly 15s linear infinite;
+}
+
+#butterflies::after{
+    content:"🦋";
+    position:absolute;
+    left:-20%;
+    top:60%;
+    font-size:30px;
+    animation:flyButterfly 20s linear infinite;
+}
+
+@keyframes flyButterfly{
+
+    from{
+        transform:translateX(-100px);
+    }
+
+    to{
+        transform:translateX(120vw);
+    }
+
+}
+
+/* MEMORY GAME */
+
+#memory-board{
+    margin-top:25px;
+    display:grid;
+    grid-template-columns:repeat(4,90px);
+    gap:15px;
+    justify-content:center;
+}
+
+.card{
+    width:90px;
+    height:90px;
+    border-radius:15px;
+    background:#b388eb;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:34px;
+    cursor:pointer;
+    color:transparent;
+    transition:.3s;
+}
+
+.card.flipped{
+    background:white;
+    color:black;
+}
+
+/* MAZE */
+
+#maze{
+    margin-top:20px;
+    display:grid;
+    gap:2px;
+    justify-content:center;
+}
+
+.cell{
+    width:60px;
+    height:60px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:28px;
+    border-radius:8px;
+    background:white;
+}
+
+.wall{
+    background:#7b2cbf;
+}
+
+.player{
+    background:#f8edff;
+}
+
+.status{
+    margin-top:10px;
+    font-weight:600;
+    color:#6a0dad;
+}
+
+.instruction{
+    margin-top:15px;
+}
+
+/* ENVELOPE */
+
+#envelope{
+    margin-top:20px;
+    cursor:pointer;
+    transition:.5s;
+}
+
+.envelope-front{
+    font-size:120px;
+}
+
+#envelope:hover{
+    transform:scale(1.08);
+}
+
+/* LETTER */
+
+.letter{
+    background:#fffdf7;
+    padding:35px;
+    border-radius:25px;
+    max-width:700px;
+    box-shadow:0 8px 25px rgba(0,0,0,.15);
+}
+
+#messageText{
+    margin-top:15px;
+    font-size:18px;
+}
+
+/* BOOK */
+
+.book{
+    width:350px;
+    height:450px;
+    position:relative;
+    margin-bottom:20px;
+}
+
+.page{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:white;
+    border-radius:15px;
+    display:none;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,.2);
+}
+
+.active-page{
+    display:block;
+}
+
+.page img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.page-content{
+    padding:30px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    height:100%;
+    text-align:center;
+}
+
+/* FINAL SCREEN */
+
+#final-screen h1{
+    font-size:3rem;
+}
+
+#final-screen h2{
+    margin-bottom:20px;
+}
+
+/* CONFETTI */
+
+.confetti{
+    position:absolute;
+    font-size:25px;
+    animation:confettiFall 5s linear infinite;
+}
+
+@keyframes confettiFall{
+
+    from{
+        transform:translateY(-100px);
+    }
+
+    to{
+        transform:translateY(120vh);
+    }
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    #memory-board{
+        grid-template-columns:repeat(4,70px);
+    }
+
+    .card{
+        width:70px;
+        height:70px;
+    }
+
+    .cell{
+        width:45px;
+        height:45px;
+        font-size:22px;
+    }
+
+    .book{
+        width:280px;
+        height:380px;
+    }
+
+}
